@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<title>Taranbir Singh - Green Theme</title>
+<style>
+    body {
+        font-family: Arial, sans-serif;
+        margin: 0;
+        padding: 0;
+        background-color: #e6f2e6; /* very light green */
+        color: #1b3a1b; /* dark green text */
+    }
+
+    /* Navigation Bar */
+    nav {
+        background-color: #2e7d32; /* rich green */
+        padding: 20px;
+        text-align: right;
+    }
+
+    nav a {
+        color: #d0f0c0; /* pale green */
+        margin-left: 20px;
+        text-decoration: none;
+        font-weight: bold;
+        transition: color 0.3s ease;
+    }
+
+    nav a:hover {
+        color: #a3c293; /* muted green */
+        text-decoration: underline;
+    }
+
+    /* Header */
+    header {
+        background-color: #4caf50; /* bright green */
+        text-align: center;
+        padding: 50px 20px;
+        color: white;
+    }
+
+    /* Green circular logo */
+    .logo {
+        width: 120px;
+        height: 120px;
+        background: #145214; /* dark forest green */
+        color: #b4e197; /* soft light green */
+        font-size: 60px;
+        font-weight: bold;
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        margin: 0 auto 20px auto;
+        font-family: 'Arial Black', Arial, sans-serif;
+        user-select: none;
+        box-shadow: 0 0 15px rgba(20, 82, 20, 0.8);
+    }
+
+    header h1 {
+        margin: 0;
+        font-size: 2.5em;
+        font-weight: 900;
+        letter-spacing: 1.5px;
+    }
+
+    header h1 span {
+        color: #c9f0c9; /* very light green */
+    }
+
+    header p {
+        font-style: italic;
+        margin-top: 10px;
+        font-size: 1.1em;
+        color: #d9f0d9;
+    }
+
+    /* Section Titles */
+    .section-title {
+        background-color: #2e7d32; /* rich green */
+        color: #d0f0c0; /* pale green */
+        padding: 12px;
+        text-align: center;
+        font-weight: bold;
+        font-size: 1.4em;
+        margin-top: 40px;
+        border-radius: 8px;
+        box-shadow: 0 0 10px rgba(46, 125, 50, 0.5);
+    }
+
+    /* Section Content */
+    .section {
+        padding: 20px;
+        text-align: center;
+        max-width: 800px;
+        margin: 0 auto;
+        color: #1b3a1b;
+        background-color: #d9efd9; /* very pale green */
+        border-radius: 10px;
+        box-shadow: 0 0 10px rgba(46, 125, 50, 0.2);
+    }
+
+    /* Work Gallery */
+    .work-gallery {
+        display: flex;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 40px;
+        padding: 20px;
+    }
+
+    .work-item {
+        width: 300px;
+        text-align: center;
+        background-color: #f1f9f1;
+        border-radius: 10px;
+        padding: 15px;
+        box-shadow: 0 0 10px rgba(46, 125, 50, 0.3);
+        transition: transform 0.3s ease;
+    }
+
+    .work-item:hover {
+        transform: scale(1.05);
+        box-shadow: 0 0 15px rgba(46, 125, 50, 0.6);
+    }
+
+    .work-item img {
+        width: 100%;
+        border-radius: 8px;
+        border: 2px solid #a3c293;
+    }
+
+    .work-item ul {
+        text-align: left;
+        list-style: none;
+        padding-left: 0;
+        margin-top: 10px;
+        color: #145214;
+    }
+
+    .work-item li::before {
+        content: "✓ ";
+        color: #2e7d32;
+        font-weight: bold;
+    }
+
+    /* Contact Form */
+    .contact-form {
+        background-color: #d9efd9; /* very pale green */
+        padding: 30px 20px;
+        max-width: 600px;
+        margin: 40px auto;
+        border-radius: 10px;
+        box-shadow: 0 0 15px rgba(46, 125, 50, 0.3);
+    }
+
+    .contact-form form {
+        display: flex;
+        flex-direction: column;
+    }
+
+    .contact-form label {
+        margin-top: 10px;
+        font-weight: bold;
+        color: #145214;
+    }
+
+    .contact-form input,
+    .contact-form textarea {
+        margin-top: 6px;
+        padding: 10px;
+        border-radius: 6px;
+        border: 1px solid #a3c293;
+        font-size: 1em;
+        resize: vertical;
+        color: #145214;
+    }
+
+    .contact-form input:focus,
+    .contact-form textarea:focus {
+        outline: none;
+        border-color: #2e7d32;
+        box-shadow: 0 0 5px #2e7d32;
+    }
+
+    .contact-form button {
+        margin-top: 20px;
+        background-color: #2e7d32;
+        color: #d0f0c0;
+        border: none;
+        padding: 12px;
+        font-size: 1.2em;
+        border-radius: 8px;
+        cursor: pointer;
+        transition: background-color 0.3s ease;
+    }
+
+    .contact-form button:hover {
+        background-color: #145214;
+    }
+
+    /* Responsive */
+    @media (max-width: 700px) {
+        .work-gallery {
+            flex-direction: column;
+            align-items: center;
+        }
+        .work-item {
+            width: 90%;
+        }
+    }
+</style>
+</head>
+<body>
+
+<nav>
+    <a href="#about">About Me</a>
+    <a href="#works">My Works</a>
+    <a href="#contact">Contact Me</a>
+</nav>
+
+<header>
+    <div class="logo">TS</div>
+    <h1>Hello, I'm <span>Taranbir Singh</span></h1>
+    <p>Aspiring Web Developer</p>
+</header>
+
+<div id="about">
+    <div class="section-title">About Me</div>
+    <div class="section">
+        <p>I'm still in school learning codes.</p>
+    </div>
+</div>
+
+<div id="works">
+    <div class="section-title">My Works</div>
+    <div class="work-gallery">
+
+        <div class="work-item">
+            <img src="https://via.placeholder.com/300x200.png?text=Slambook+Project" alt="Slambook Project" />
+            <p>Slambook Project</p>
+            <ul>
+                <li>Filename: GH_ICT9E_Q1SW1_Singh_Taranbir.html</li>
+                <li>Created using HTML &amp; CSS</li>
+                <li>Saved locally on my computer</li>
+            </ul>
+        </div>
+
+        <div class="work-item">
+            <img src="https://via.placeholder.com/300x200.png?text=Top+3+Movies" alt="Top 3 Movies" />
+            <p>My Top 3 Best Movies</p>
+            <ul>
+                <li>HTML &amp; CSS Project</li>
+                <li>Uses images and lists</li>
+                <li>Practices layout structure</li>
+            </ul>
+        </div>
+
+    </div>
+</div>
+
+<div id="contact">
+    <div class="section-title">Contact Me</div>
+    <div class="contact-form">
+        <form>
+            <label>Name:</label>
+            <input type="text" name="name" placeholder="Enter your name" />
+            
+            <label>Email:</label>
+            <input type="email" name="email" placeholder="Enter your email" />
+            
+            <label>Message:</label>
+            <textarea name="message" rows="5" placeholder="Write your message here"></textarea>
+            
+            <button type="submit">Send</button>
+        </form>
+    </div>
+</div>
+
+</body>
+</html>
